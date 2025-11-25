@@ -1,0 +1,11 @@
+Error en la fila : 2
+Salida no en un borde : s ubicado en -> (1,1) 
+caracter invalido : i ubicado en -> (1,5) 
+caracter invalido : i ubicado en -> (3,2) 
+Entrada no en un borde : e ubicado en -> (3,8) 
+Entradas Multiples 
+Entrada en : (2,0) 
+Entrada en : (3,8) 
+Salidas Multiples: 
+Salida en : (1,1) 
+Salida en : (1,9) 

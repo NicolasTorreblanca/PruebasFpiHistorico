@@ -1,0 +1,4 @@
+Aquiles Baeza,bicicleta,menke,paex, morales,maquinas
+Esteban Quito,transformer,lego,menke,paex, morales,maquinas
+Elsa Payo,carbon,menke,paex, morales,maquinas
+Zacarias Labarca del Rio,nintendo switch,menke,paex, morales,maquinas

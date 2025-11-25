@@ -1,0 +1,18 @@
+####################
+GENERAL
+####################
+MESAS ESCRUTADAS 
+CORRECTAS: 46
+DESCUADRADAS: 1
+####################
+RESULTADOS PARCIALES
+####################
+BORIS LEONARDO GONZÁLEZ REYES,1716,27.18%
+MIGUEL ÁNGEL VERA LOBOS,1146,18.15%
+RENÉ ARTURO DE LA VEGA FUENTES,3029,47.98%
+NULOS,190,3.01%
+BLANCOS,231,3.65%
+####################
+MESAS DESCUADRADAS
+####################
+16M
