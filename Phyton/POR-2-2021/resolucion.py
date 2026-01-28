@@ -4,9 +4,9 @@
 # PROFESOR DE LABORATORIO: JULIO FUENTEALBA
 #
 # AUTOR
-# NOMBRE: Bastian Alejandro Arias Cerda
-# RUT: 20.590.349-6
-# CARRERA: Ingeniería Civil en Industrias
+# NOMBRE: Nicolas Torreblanca
+# RUT:
+# CARRERA: Ingenieria Civil Informatica
 # DESCRIPCIÓN DEL PROGRAMA ...Este programa cumple la funcion de leer archivos, evaluarlos y entregar un texto con el nombre y los regalos correspondientes.
 
 #importamos las funciones dadas por el enunciado desde el archivo Jojojo.py

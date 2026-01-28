@@ -4,9 +4,9 @@
 # PROFESOR DE LABORATORIO: JULIO FUENTEALBA
 #
 # AUTOR
-# NOMBRE: Bastian Alejandro Arias Cerda
-# RUT: 20.590.349-6
-# CARRERA: Ingeniería Civil en Industrias
+# NOMBRE: Nicolas Torreblanca
+# RUT:
+# CARRERA: Ingenieria Civil Informatica
 # DESCRIPCIÓN DEL PROGRAMA : Programa que permite Encontrar el camino en un laberinto
 
 
