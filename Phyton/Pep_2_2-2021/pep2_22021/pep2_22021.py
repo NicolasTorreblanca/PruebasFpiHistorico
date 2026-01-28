@@ -4,9 +4,9 @@
 # PROFESOR DE LABORATORIO: 
 #
 # AUTOR
-# NOMBRE: 
-# RUT: 
-# CARRERA: 
+# NOMBRE: Nicolas Torreblanca
+# RUT:
+# CARRERA: Ingenieria Civil Informatica 
 # DESCRIPCION DE PROGRAMA
 
 # Este programa busca resolver el problema que al servel se le produce en las
